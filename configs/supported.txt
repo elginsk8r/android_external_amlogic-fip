@@ -1,3 +1,4 @@
 sei510
 sei610
+vim3
 vim3l
