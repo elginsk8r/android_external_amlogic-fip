@@ -1,3 +1,4 @@
+odroid-n2
 sei510
 sei610
 vim3
